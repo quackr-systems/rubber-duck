@@ -58,7 +58,7 @@ if (-not [string]::IsNullOrWhiteSpace($currentVersion) -and -not [string]::IsNul
       $remVer = [version]($remoteVersion.TrimStart('v'))
       if ($curVer -lt $remVer) {
         Write-Host "New version available: $currentVersion -> $remoteVersion"
-        Write-Host "Changelog: https://github.com/sprngr/rubber-duck/blob/main/CHANGELOG.md"
+        Write-Host "Changelog: https://github.com/quackr-systemsrubber-duck/blob/main/CHANGELOG.md"
         $reply = Read-Host "Update now? [y/N]"
         if ($reply -ne "y" -and $reply -ne "Y") { Write-Host "Skipping update."; exit 0 }
       } else {

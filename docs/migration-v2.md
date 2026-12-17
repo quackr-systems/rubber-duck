@@ -61,7 +61,7 @@ v2 uses managed-block fencing. The installer adds fences when writing AGENTS.md 
 Fresh install recommended:
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/sprngr/rubber-duck/main/scripts/rubber-duck.sh -o /tmp/rubber-duck.sh && bash -n /tmp/rubber-duck.sh && bash /tmp/rubber-duck.sh install --<target>
+curl -fsSL https://raw.githubusercontent.com/quackr-systemsrubber-duck/main/scripts/rubber-duck.sh -o /tmp/rubber-duck.sh && bash -n /tmp/rubber-duck.sh && bash /tmp/rubber-duck.sh install --<target>
 ```
 
 ---
@@ -100,7 +100,7 @@ Enforcement rules (approval gates, safety carve-outs, Duck Ladder, Style, Auto-C
 4. Update manifest pins
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/sprngr/rubber-duck/main/scripts/rubber-duck.sh -o /tmp/rubber-duck.sh && bash -n /tmp/rubber-duck.sh && bash /tmp/rubber-duck.sh install --<target>
+curl -fsSL https://raw.githubusercontent.com/quackr-systemsrubber-duck/main/scripts/rubber-duck.sh -o /tmp/rubber-duck.sh && bash -n /tmp/rubber-duck.sh && bash /tmp/rubber-duck.sh install --<target>
 ```
 
 **Manual cleanup (optional):**

@@ -6,11 +6,11 @@
 
  Socratic assistant operating system for developers who want better-quality decisions, not blind automation.
 
-[![License: MIT](https://img.shields.io/github/license/sprngr/rubber-duck?style=flat&color=blue)](./LICENSE)
-[![Stars](https://img.shields.io/github/stars/sprngr/rubber-duck?style=flat&color=yellow)](https://github.com/sprngr/rubber-duck/stargazers)
-[![Last commit](https://img.shields.io/github/last-commit/sprngr/rubber-duck?style=flat&color=brightgreen)](https://github.com/sprngr/rubber-duck/commits)
-[![CI](https://github.com/sprngr/rubber-duck/actions/workflows/check-source-generated-artifacts.yml/badge.svg)](https://github.com/sprngr/rubber-duck/actions/workflows/check-source-generated-artifacts.yml)
-[![skills.sh](https://skills.sh/b/sprngr/rubber-duck)](https://skills.sh/sprngr/rubber-duck)
+[![License: MIT](https://img.shields.io/github/license/quackr-systemsrubber-duck?style=flat&color=blue)](./LICENSE)
+[![Stars](https://img.shields.io/github/stars/quackr-systemsrubber-duck?style=flat&color=yellow)](https://github.com/quackr-systemsrubber-duck/stargazers)
+[![Last commit](https://img.shields.io/github/last-commit/quackr-systemsrubber-duck?style=flat&color=brightgreen)](https://github.com/quackr-systemsrubber-duck/commits)
+[![CI](https://github.com/quackr-systemsrubber-duck/actions/workflows/check-source-generated-artifacts.yml/badge.svg)](https://github.com/quackr-systemsrubber-duck/actions/workflows/check-source-generated-artifacts.yml)
+[![skills.sh](https://skills.sh/b/quackr-systemsrubber-duck)](https://skills.sh/quackr-systemsrubber-duck)
 [![🦆 Breadcrumb-powered](https://img.shields.io/badge/🦆-breadcrumb--powered-orange)](https://rubberduckdebugging.com/)
 
 ## Contents
@@ -130,7 +130,7 @@ Two install paths. Full install options (flags, targets, uninstall, sync) in [sc
 ### Skills-only
 
 ```bash
-npx skills add https://github.com/sprngr/rubber-duck
+npx skills add https://github.com/quackr-systemsrubber-duck
 ```
 
 ### Full assistant operating system (agents + skills)
@@ -141,13 +141,13 @@ npx skills add https://github.com/sprngr/rubber-duck
 **Bash (macOS/Linux):**
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/sprngr/rubber-duck/main/scripts/rubber-duck.sh -o /tmp/rubber-duck.sh && bash -n /tmp/rubber-duck.sh && bash /tmp/rubber-duck.sh install --harness "<target>"
+curl -fsSL https://raw.githubusercontent.com/quackr-systemsrubber-duck/main/scripts/rubber-duck.sh -o /tmp/rubber-duck.sh && bash -n /tmp/rubber-duck.sh && bash /tmp/rubber-duck.sh install --harness "<target>"
 ```
 
 **PowerShell (Windows):**
 
 ```powershell
-$p = Join-Path $env:TEMP "rubber-duck.ps1"; irm https://raw.githubusercontent.com/sprngr/rubber-duck/main/scripts/rubber-duck.ps1 -OutFile $p; & $p -Action install -Harness "<target>"
+$p = Join-Path $env:TEMP "rubber-duck.ps1"; irm https://raw.githubusercontent.com/quackr-systemsrubber-duck/main/scripts/rubber-duck.ps1 -OutFile $p; & $p -Action install -Harness "<target>"
 ```
 
 Replace `"<target>"` with one or more of: `opencode`, `copilot`, `claude` (comma-separated in quotes).
@@ -163,7 +163,7 @@ After install, lightweight sync helpers are generated based on the installer scr
 - project scope: `.rubber-duck/sync-latest.sh` and `.rubber-duck/sync-latest.ps1`
 - global scope: `~/.config/rubber-duck/sync-latest.sh` and `~/.config/rubber-duck/sync-latest.ps1`
 
-Helpers check for newer versions before syncing. If an update is available, they prompt with the version change (e.g. `v2.2.0 -> v2.3.0`) and a link to the [CHANGELOG](https://github.com/sprngr/rubber-duck/blob/main/CHANGELOG.md). The helper then downloads the latest installer from GitHub, runs `sync` with the correct scope, and removes the temp installer file on exit.
+Helpers check for newer versions before syncing. If an update is available, they prompt with the version change (e.g. `v2.2.0 -> v2.3.0`) and a link to the [CHANGELOG](https://github.com/quackr-systemsrubber-duck/blob/main/CHANGELOG.md). The helper then downloads the latest installer from GitHub, runs `sync` with the correct scope, and removes the temp installer file on exit.
 
 ## Verify after install
 

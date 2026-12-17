@@ -151,8 +151,8 @@ Examples:
   scripts/rubber-duck.sh install --claude --skip-skills
   scripts/rubber-duck.sh sync --project
   scripts/rubber-duck.sh install --opencode --source local
-  curl -fsSL https://raw.githubusercontent.com/sprngr/rubber-duck/main/scripts/rubber-duck.sh -o /tmp/rubber-duck.sh && bash -n /tmp/rubber-duck.sh && bash /tmp/rubber-duck.sh install --opencode
-  curl -fsSL https://raw.githubusercontent.com/sprngr/rubber-duck/v2-quackening/scripts/rubber-duck.sh -o /tmp/rubber-duck.sh && bash -n /tmp/rubber-duck.sh && bash /tmp/rubber-duck.sh install --opencode --branch v2-quackening
+  curl -fsSL https://raw.githubusercontent.com/quackr-systemsrubber-duck/main/scripts/rubber-duck.sh -o /tmp/rubber-duck.sh && bash -n /tmp/rubber-duck.sh && bash /tmp/rubber-duck.sh install --opencode
+  curl -fsSL https://raw.githubusercontent.com/quackr-systemsrubber-duck/v2-quackening/scripts/rubber-duck.sh -o /tmp/rubber-duck.sh && bash -n /tmp/rubber-duck.sh && bash /tmp/rubber-duck.sh install --opencode --branch v2-quackening
 EOF
 }
 
@@ -189,7 +189,7 @@ resolve_canonical_version() {
 }
 
 # Exact rawBase prefix required unless --allow-untrusted-source is set.
-ALLOWED_RAW_BASE_PREFIX="https://raw.githubusercontent.com/sprngr/rubber-duck"
+ALLOWED_RAW_BASE_PREFIX="https://raw.githubusercontent.com/quackr-systemsrubber-duck"
 ALLOW_UNTRUSTED_SOURCE=0
 
 # Compute SHA-256 of a file, print "sha256:<hex>". Returns 1 on error.
@@ -553,7 +553,7 @@ fi
 
 # Default RAW_BASE from branch if not explicitly set via --raw-base
 if [[ -z "${RAW_BASE}" ]]; then
-  RAW_BASE="https://raw.githubusercontent.com/sprngr/rubber-duck/${BRANCH}"
+  RAW_BASE="https://raw.githubusercontent.com/quackr-systemsrubber-duck/${BRANCH}"
 fi
 if [[ "${BRANCH}" != "main" ]]; then
   log "Using branch: ${BRANCH}"
@@ -1195,9 +1195,9 @@ case "${EFFECTIVE_SOURCE}" in
     ;;
   web|*)
     if [[ "${BRANCH}" == "main" ]]; then
-      SKILLS_SOURCE="https://github.com/sprngr/rubber-duck"
+      SKILLS_SOURCE="https://github.com/quackr-systemsrubber-duck"
     else
-      SKILLS_SOURCE="https://github.com/sprngr/rubber-duck#${BRANCH}"
+      SKILLS_SOURCE="https://github.com/quackr-systemsrubber-duck#${BRANCH}"
     fi
     ;;
 esac

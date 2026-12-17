@@ -52,7 +52,7 @@ function Resolve-CanonicalVersion {
 }
 
 # Exact rawBase prefix required unless -AllowUntrustedSource is set.
-$AllowedRawBasePrefix = "https://raw.githubusercontent.com/sprngr/rubber-duck"
+$AllowedRawBasePrefix = "https://raw.githubusercontent.com/quackr-systemsrubber-duck"
 
 # Compute SHA-256 of a file, return "sha256:<hex>". Returns $null on error.
 function Get-Sha256([string]$Path) {
@@ -235,7 +235,7 @@ function rubber-duck {
   }
   # Default RawBase from branch if not explicitly set
   if ([string]::IsNullOrWhiteSpace($RawBase)) {
-    $RawBase = "https://raw.githubusercontent.com/sprngr/rubber-duck/$Branch"
+    $RawBase = "https://raw.githubusercontent.com/quackr-systemsrubber-duck/$Branch"
   }
   if ($Branch -ne "main") {
     Write-Host "Using branch: $Branch"
@@ -979,9 +979,9 @@ try {
     "local" { $SkillsSource = $RepoRoot }
     default {
       if ($Branch -eq "main") {
-        $SkillsSource = "https://github.com/sprngr/rubber-duck"
+        $SkillsSource = "https://github.com/quackr-systemsrubber-duck"
       } else {
-        $SkillsSource = "https://github.com/sprngr/rubber-duck#$Branch"
+        $SkillsSource = "https://github.com/quackr-systemsrubber-duck#$Branch"
       }
     }
   }

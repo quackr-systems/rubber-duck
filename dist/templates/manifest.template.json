@@ -3,7 +3,7 @@
   "source": {
     "mode": "web",
     "sourceRef": "main",
-    "rawBase": "https://raw.githubusercontent.com/sprngr/rubber-duck/main",
+    "rawBase": "https://raw.githubusercontent.com/quackr-systemsrubber-duck/main",
     "lastAppliedVersion": "v0.0.0"
   },
   "pins": {},
