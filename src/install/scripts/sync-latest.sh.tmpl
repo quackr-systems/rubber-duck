@@ -35,7 +35,7 @@ if [[ -n "${CURRENT_VERSION}" && -n "${REMOTE_VERSION}" ]]; then
     echo "Already up to date (${CURRENT_VERSION})."
   elif [[ "$(printf '%s\n%s\n' "${CURRENT_VERSION}" "${REMOTE_VERSION}" | sort -V | tail -n1)" == "${REMOTE_VERSION}" ]]; then
     echo "New version available: ${CURRENT_VERSION} -> ${REMOTE_VERSION}"
-    echo "Changelog: https://github.com/quackr-systemsrubber-duck/blob/main/CHANGELOG.md"
+    echo "Changelog: https://github.com/quackr-systems/rubber-duck/blob/main/CHANGELOG.md"
     printf "Update now? [y/N] "
     read -r REPLY
     if [[ "${REPLY}" != "y" && "${REPLY}" != "Y" ]]; then

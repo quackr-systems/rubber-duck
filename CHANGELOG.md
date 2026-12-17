@@ -287,7 +287,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 
-- Installer canonical-source guardrail: `rawBase` defaults to the canonical prefix `https://raw.githubusercontent.com/quackr-systemsrubber-duck` to avoid accidentally installing from a fork or mistyped URL. Override with `--allow-untrusted-source` / `-AllowUntrustedSource` (emits warning) when installing from a fork or mirror. Applies to both `install` and `sync` paths.
+- Installer canonical-source guardrail: `rawBase` defaults to the canonical prefix `https://raw.githubusercontent.com/quackr-systems/rubber-duck` to avoid accidentally installing from a fork or mistyped URL. Override with `--allow-untrusted-source` / `-AllowUntrustedSource` (emits warning) when installing from a fork or mirror. Applies to both `install` and `sync` paths.
 - Installer SHA-256 artifact record + skip-unchanged install: `install` writes a `pins` block into the manifest recording the hash of each installed agent file. Subsequent installs compare fetched artifacts against the destination and skip rewriting files that already match (preserving mtime and speeding up reinstalls). Pins are refreshed after each install to reflect current disk state.
 - Installer downgrade warning: emits `WARN: downgrade: manifest lastAppliedVersion X > incoming Y` when installing an older release than the manifest records. Warning only; does not block the install.
 - Installer test suite (`tests/run-installer.sh`, `make check-installer`) covering fresh install, reinstall pin verify, pin tamper mismatch, sync install-then-prune round-trip, and rawBase allowlist scenarios in isolated tmp workspaces.
@@ -324,7 +324,7 @@ Patch release: duck-tape opencode plugin hook hardening.
 - Rotation comment aligned with actual behavior
 - Tests: `sessionId` traversal guard, extraction edge cases (`<`-prefixed user text skip, multiple DECISION_PATTERN variants, `lastText` assignment, null-info guards)
 
-- **Full Changelog**: [v2.0.0...v2.0.1](https://github.com/quackr-systemsrubber-duck/compare/v2.0.0...v2.0.1)
+- **Full Changelog**: [v2.0.0...v2.0.1](https://github.com/quackr-systems/rubber-duck/compare/v2.0.0...v2.0.1)
 
 ## [v2.0.0] - 2026-08-02
 
@@ -424,11 +424,11 @@ Major release: validation framework, UX standardization, agent consolidation, ne
 - None expected; additive changes only
 - AGENTS.md policy block uses managed fencing (backward compatible)
 
-**Full Changelog**: [v1.1.0...v2.0.0](https://github.com/quackr-systemsrubber-duck/compare/v1.1.0...v2.0.0)
+**Full Changelog**: [v1.1.0...v2.0.0](https://github.com/quackr-systems/rubber-duck/compare/v1.1.0...v2.0.0)
 
 ## [v1.1.0] - 2024-07-17
 
-Released v1.1 with optimizations & tweaks ([#8](https://github.com/quackr-systemsrubber-duck/pull/8))
+Released v1.1 with optimizations & tweaks ([#8](https://github.com/quackr-systems/rubber-duck/pull/8))
 
 ### Added
 
@@ -444,7 +444,7 @@ Released v1.1 with optimizations & tweaks ([#8](https://github.com/quackr-system
 
 - duck-debt to be deferred marker agnostic (TODO/FIXME/HACK/XXX)
 
-**Full Changelog**: [v1.0.0...v1.1.0](https://github.com/quackr-systemsrubber-duck/compare/v1.0.0...v1.1.0)
+**Full Changelog**: [v1.0.0...v1.1.0](https://github.com/quackr-systems/rubber-duck/compare/v1.0.0...v1.1.0)
 
 ## [v1.0.0] - 2024-07-03
 
@@ -459,7 +459,7 @@ Initial stable release.
 - Skills: duck-debt, duck-debug, duck-design, duck-explain, duck-review, duck-teach, duck-triage
 - Core Rubber Duck philosophy documentation
 
-**Full Changelog**: [https://github.com/quackr-systemsrubber-duck/commits/v1.0.0](https://github.com/quackr-systemsrubber-duck/commits/v1.0.0)
+**Full Changelog**: [https://github.com/quackr-systems/rubber-duck/commits/v1.0.0](https://github.com/quackr-systems/rubber-duck/commits/v1.0.0)
 
 ---
 

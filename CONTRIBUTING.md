@@ -16,7 +16,7 @@ Read the full [Philosophy](./docs/architecture/01-philosophy.md) before designin
 
 ### 1. Reporting Bugs
 
-- Use the [issue tracker](https://github.com/quackr-systemsrubber-duck/issues).
+- Use the [issue tracker](https://github.com/quackr-systems/rubber-duck/issues).
 - Provide a minimal reproduction path.
 - Include the active agent target (Claude Code, Copilot, OpenCode) and the specific skill invoked (e.g., `duck-debug`).
 

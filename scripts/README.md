@@ -143,7 +143,7 @@ Use PowerShell CLI for Windows-native environments.
 - AGENTS.md: always installed as a version marker.
 
 - Installer supports web invocation:
-  - Bash: `curl -fsSL https://raw.githubusercontent.com/quackr-systemsrubber-duck/main/scripts/rubber-duck.sh -o /tmp/rubber-duck.sh && bash -n /tmp/rubber-duck.sh && bash /tmp/rubber-duck.sh <command>`
+  - Bash: `curl -fsSL https://raw.githubusercontent.com/quackr-systems/rubber-duck/main/scripts/rubber-duck.sh -o /tmp/rubber-duck.sh && bash -n /tmp/rubber-duck.sh && bash /tmp/rubber-duck.sh <command>`
   - PowerShell: download script then execute.
 - For non-`main` sources, pass `--branch <name>` / `-Branch <name>` explicitly.
   - Fresh install seeds the manifest from `dist/templates/manifest.template.json` when running against a local checkout; web installs use built-in defaults.
@@ -189,7 +189,7 @@ scripts/rubber-duck.sh install --claude --project --session-hook
   - global: `~/.config/rubber-duck/manifest.json`
 - `sync` reads manifest from the scope you invoke it with. Run `sync --project` / `-Project` from the project root that owns the manifest.
 - `rawBase` guardrail:
-  - defaults to the canonical prefix `https://raw.githubusercontent.com/quackr-systemsrubber-duck`; helps avoid accidentally pointing at a fork or mistyped URL
+  - defaults to the canonical prefix `https://raw.githubusercontent.com/quackr-systems/rubber-duck`; helps avoid accidentally pointing at a fork or mistyped URL
   - override with `--allow-untrusted-source` / `-AllowUntrustedSource` (emits warning) when installing from a fork or mirror
 - Artifact pinning (SHA-256), used as a change log and skip-unchanged optimization:
   - `install` writes a `pins` block with hashes of installed agent files and policy artifact

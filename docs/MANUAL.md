@@ -89,7 +89,7 @@ See also: [best practices](./best-practices.md) for routing, scope, and approval
 Use safe web flow (download, syntax check, execute):
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/quackr-systemsrubber-duck/main/scripts/rubber-duck.sh -o /tmp/rubber-duck.sh && bash -n /tmp/rubber-duck.sh && bash /tmp/rubber-duck.sh install --<target>
+curl -fsSL https://raw.githubusercontent.com/quackr-systems/rubber-duck/main/scripts/rubber-duck.sh -o /tmp/rubber-duck.sh && bash -n /tmp/rubber-duck.sh && bash /tmp/rubber-duck.sh install --<target>
 ```
 
 Replace `<target>` with `opencode`, `copilot`, or `claude`. Full flags and platform variants: [scripts/README.md](../scripts/README.md).
